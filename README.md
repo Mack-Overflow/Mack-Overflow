@@ -3,7 +3,7 @@
 - 👀 I’m interested in Cybersecurity, NuxtJS, Laravel & ML
 - 🌱 I’m currently learning Kubernetes and Rust
 - 💞️ I’m looking to collaborate on Laravel, Vue, C++, Rust and Go projects
-- 📫 How to reach me: kmckrola@protonmail.com or at https://www.linkedin.com/in/kenneth-mckrola-b31801197
+- 📫 How to reach me: k.m.mckrola@gmail.com or at https://www.linkedin.com/in/kenneth-mckrola
 
 <!---
 Mack-Overflow/Mack-Overflow is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
