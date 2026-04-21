@@ -2,7 +2,7 @@
 - You can see EXACTLY how I look when debugging anything CSS in my Profile Pic
 - 👀 I’m interested in Cybersecurity, NuxtJS, Laravel & ML
 - 🌱 I’m currently learning Kubernetes and Rust
-- 💞️ I’m looking to collaborate on Laravel, Vue, C++/CUDA and Go projects
+- 💞️ I’m looking to collaborate on Laravel, Vue, C++, Rust and Go projects
 - 📫 How to reach me: kmckrola@protonmail.com or at https://www.linkedin.com/in/kenneth-mckrola-b31801197
 
 <!---
